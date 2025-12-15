@@ -1,0 +1,205 @@
+/* ===========================
+   RESET E TIPOGRAFIA
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+    padding: 1rem 2rem;
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+}
+
+.navbar-nav .nav-link {
+    font-size: 1.1rem;
+    margin-left: 1rem;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffc107;
+}
+
+/* ===========================
+   HERO
+=========================== */
+section.text-center.bg-light {
+    background: linear-gradient(90deg, #fff, #f1f3f5);
+    padding: 5rem 0;
+}
+
+section.text-center h1 {
+    font-size: 3rem;
+    color: #343a40;
+}
+
+section.text-center p.lead {
+    font-size: 1.25rem;
+    color: #6c757d;
+}
+
+section.text-center .btn {
+    font-size: 1.2rem;
+    padding: 0.8rem 2rem;
+    transition: all 0.3s;
+}
+
+section.text-center .btn:hover {
+    background-color: #ffc107;
+    border-color: #ffc107;
+}
+
+/* ===========================
+   CARDS DE PRODUTOS
+=========================== */
+.card {
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #343a40;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
+.card .btn {
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s;
+}
+
+.card .btn:hover {
+    background-color: #ffc107;
+    border-color: #ffc107;
+}
+
+/* ===========================
+   SEÇÕES
+=========================== */
+section.py-5 {
+    padding: 4rem 0;
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+footer {
+    background-color: #343a40;
+    color: #f8f9fa;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+/* ===========================
+   FORMULÁRIOS
+=========================== */
+form .form-control {
+    border-radius: 0.5rem;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+form .btn {
+    border-radius: 0.5rem;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 200px;
+    }
+    
+    section.text-center h1 {
+        font-size: 2.2rem;
+    }
+    
+    section.text-center p.lead {
+        font-size: 1rem;
+    }
+    
+    section.text-center .btn {
+        font-size: 1rem;
+        padding: 0.6rem 1.5rem;
+    }
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Logo da navbar */
+.logo-navbar {
+    max-height: 200px; /* maior tamanho da logo sem quebrar a navbar */
+    width: auto;
+}
+
+/* Avatar */
+.avatar-navbar {
+    width: 50px;
+    height: 50px;
+}
+.navbar {
+    height: 100px; /* altura fixa que você quiser */
+    min-height: 100px; /* garante que não encolha */
+}
+
+.navbar .container {
+    height: 100%; /* container acompanha a altura da navbar */
+    display: flex;
+    align-items: center; /* centraliza verticalmente o conteúdo */
+}
+
+.brand-text {
+    font-family: 'Poppins', sans-serif; /* exemplo de fonte moderna */
+    font-weight: 700; /* negrito */
+    font-size: 3.00rem; /* tamanho da fonte */
+    color: #fff; /* mantém branco da navbar */
+}
+
+/* Importar fonte do Google Fonts no topo do CSS ou head */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
